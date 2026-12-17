@@ -1,3 +1,4 @@
+# Self-incriminating bug subject: the mute button did exactly its job.
 import os
 
 LINE = (
